@@ -1,0 +1,11 @@
+[audit_trail_db]
+host     = your-audit-trail-db-host.example.com
+port     = 3306
+database = your_audit_trail_database
+user     = your_username
+
+[reward_db]
+host     = your-reward-db-host.example.com
+port     = 3306
+database = your_reward_database
+user     = your_username
